@@ -53,7 +53,7 @@ I enjoy working across the machine learning pipeline, from data processing and m
 
 <p align="center">
   <img
-    src="./profile-3d-contrib/profile-green-animate.svg"
+    src="./profile-3d-contrib/profile-night-view.svg"
     width="100%"
     alt="3D GitHub Contribution Graph"
   />
