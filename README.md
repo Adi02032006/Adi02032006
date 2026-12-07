@@ -76,19 +76,22 @@ An automated interview analysis pipeline incorporating face detection, speech de
 
 **Technologies:** Python, MediaPipe, Faster-Whisper, FFmpeg
 
+
 ## GitHub Statistics
+
 <p align="center">
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api?username=Adi02032006&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"
+    src="./profile/stats.svg"
     alt="GitHub Statistics"
   />
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adi02032006&layout=compact&theme=transparent&hide_border=true"
+    src="./profile/top-langs.svg"
     alt="Most Used Languages"
   />
 </p>
+
 
 
 ## Contribution Activity
