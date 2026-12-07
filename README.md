@@ -1,57 +1,98 @@
 
-<h1 align="center">Hey there! I'm Aditya Zambare 👋</h1>
+<h1 align="center">Aditya Zambare</h1>
 
 <h3 align="center">
-  AI/ML Enthusiast | Software Developer | Mathematics & Computing
+  Mathematics and Computing | AI/ML Engineer | Software Developer
 </h3>
 
 <p align="center">
-  <a href="https://www.adityazambare.me">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-00C853?style=for-the-badge" />
-  </a>
-  <a href="https://www.linkedin.com/in/aditya-zambare-2b49a3317/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="https://github.com/Adi02032006">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
+  <a href="https://www.adityazambare.me/">Portfolio</a>
+  &nbsp; | &nbsp;
+  <a href="https://www.linkedin.com/in/aditya-zambare-2b49a3317/">LinkedIn</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/Adi02032006">GitHub</a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-- 🎓 Mathematics and Computing student at MIT Manipal
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 🧠 Exploring Deep Learning, Computer Vision and NLP
-- 💻 Building intelligent systems and practical AI applications
-- 🚀 Interested in AI research and software engineering
+I am a Mathematics and Computing student at Manipal Institute of Technology with a strong interest in artificial intelligence, machine learning and software engineering.
 
-## 🛠️ Tech Stack
+My work focuses on developing practical intelligent systems, exploring deep learning architectures and building end-to-end software applications.
 
-**Languages:** Python, C++, JavaScript
+I enjoy working across the machine learning pipeline, from data processing and model development to deployment and application integration.
 
-**AI/ML:** PyTorch, Scikit-learn, OpenCV, YOLO
+## Areas of Interest
 
-**Backend:** FastAPI, Node.js
+- Artificial Intelligence and Machine Learning
+- Deep Learning and Neural Networks
+- Computer Vision
+- Natural Language Processing
+- Applied Machine Learning Research
+- Software Engineering and System Design
 
-**Frontend:** React, HTML, CSS
+## Technical Skills
 
-**Tools:** Git, Docker, Linux
+**Programming Languages**
 
-## 🚀 Featured Projects
+Python, C++, JavaScript, SQL
 
-- **Synapse AI** — Speech analysis using emotion and intent recognition.
-- **Traffic Sign Detection** — Deep learning-based traffic sign recognition.
-- **Fraud Detection System** — Document OCR and image forensic analysis.
-- **AI Interview Analysis** — Automated audio and visual interview analysis.
+**Machine Learning and AI**
 
-## 📊 GitHub Contributions
+PyTorch, Scikit-learn, OpenCV, Ultralytics YOLO
 
-<!-- 3D contribution graph will go here -->
+**Backend and Development**
+
+FastAPI, Node.js, REST APIs
+
+**Frontend**
+
+React, HTML, CSS, Tailwind CSS
+
+**Tools and Technologies**
+
+Git, GitHub, Docker, Linux, VS Code
+
+## Selected Projects
+
+### Synapse AI
+A speech analysis application integrating emotion recognition and intent classification using a dual-head deep learning architecture.
+
+**Technologies:** PyTorch, Wav2Vec2, FastAPI, React
+
+### Traffic Sign Recognition
+A computer vision system trained on a dataset of over 30,000 traffic sign images using YOLO-based object detection.
+
+**Technologies:** Python, PyTorch, YOLO, OpenCV
+
+### Fraud Detection System
+A document verification pipeline combining OCR, PDF structural analysis and image forensics to identify potentially manipulated documents.
+
+**Technologies:** Python, Tesseract OCR, OpenCV, PyMuPDF
+
+### AI Interview Analysis
+An automated interview analysis pipeline incorporating face detection, speech detection, transcription and audio-visual feature extraction.
+
+**Technologies:** Python, MediaPipe, Faster-Whisper, FFmpeg
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Adi02032006&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adi02032006&layout=compact&theme=transparent&hide_border=true" />
+</p>
+
+## Contribution Activity
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub Contribution Graph" />
+</p>
 
 ---
 
 <p align="center">
-  <i>Building, learning and experimenting with AI.</i>
+  <a href="https://www.adityazambare.me/">
+    adityazambare.me
+  </a>
 </p>
