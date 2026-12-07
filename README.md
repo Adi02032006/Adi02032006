@@ -83,11 +83,17 @@ An automated interview analysis pipeline incorporating face detection, speech de
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adi02032006&layout=compact&theme=transparent&hide_border=true" />
 </p>
 
+
 ## Contribution Activity
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub Contribution Graph" />
+  <img
+    src="./profile-3d-contrib/profile-green-animate.svg"
+    width="100%"
+    alt="3D GitHub Contribution Graph"
+  />
 </p>
+
 
 ---
 
