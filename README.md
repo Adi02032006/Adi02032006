@@ -13,6 +13,32 @@
   <a href="https://github.com/Adi02032006">GitHub</a>
 </p>
 
+## GitHub Statistics
+
+<p align="center">
+  <img
+    height="180"
+    src="./profile/stats.svg"
+    alt="GitHub Statistics"
+  />
+  <img
+    height="180"
+    src="./profile/top-langs.svg"
+    alt="Most Used Languages"
+  />
+</p>
+
+
+## Contribution Activity
+
+<p align="center">
+  <img
+    src="./profile-3d-contrib/profile-night-view.svg"
+    width="100%"
+    alt="3D GitHub Contribution Graph"
+  />
+</p>
+
 ---
 
 ## About
@@ -31,33 +57,6 @@ I enjoy working across the machine learning pipeline, from data processing and m
 - Natural Language Processing
 - Applied Machine Learning Research
 - Software Engineering and System Design
-
-## GitHub Statistics
-
-<p align="center">
-  <img
-    height="180"
-    src="./profile/stats.svg"
-    alt="GitHub Statistics"
-  />
-  <img
-    height="180"
-    src="./profile/top-langs.svg"
-    alt="Most Used Languages"
-  />
-</p>
-
-
-
-## Contribution Activity
-
-<p align="center">
-  <img
-    src="./profile-3d-contrib/profile-night-view.svg"
-    width="100%"
-    alt="3D GitHub Contribution Graph"
-  />
-</p>
 
 
 ---
